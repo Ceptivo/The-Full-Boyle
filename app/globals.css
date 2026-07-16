@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+:root {
+  --color-cream: #faf6f1;
+  --color-blush: #f3e5e0;
+  --color-blush-dark: #e8d2c9;
+  --color-rose: #9c4a5c;
+  --color-rose-dark: #7e3a49;
+  --color-rose-light: #c97b8a;
+  --color-charcoal: #3a3230;
+  --color-charcoal-soft: #7a6f68;
+}
+
+@theme inline {
+  --color-cream: var(--color-cream);
+  --color-blush: var(--color-blush);
+  --color-blush-dark: var(--color-blush-dark);
+  --color-rose: var(--color-rose);
+  --color-rose-dark: var(--color-rose-dark);
+  --color-rose-light: var(--color-rose-light);
+  --color-charcoal: var(--color-charcoal);
+  --color-charcoal-soft: var(--color-charcoal-soft);
+  --font-sans: var(--font-geist-sans);
+  --font-serif: var(--font-fraunces);
+}
+
+html {
+  background: var(--color-cream);
+}
+
+body {
+  background: var(--color-cream);
+  color: var(--color-charcoal);
+}
+
+@layer utilities {
+  .safe-bottom {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+  .safe-top {
+    padding-top: env(safe-area-inset-top);
+  }
+}
